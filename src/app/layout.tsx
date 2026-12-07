@@ -42,11 +42,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang={LANG_HTML[idioma]} className={`${display.variable} ${sans.variable}`} suppressHydrationWarning>
       <head>
-        {/* Marca que hay JavaScript y, si ya vio la entrada en esta visita (o llega a una sección con #), la saltea */}
+        {/* Marca que hay JavaScript. La entrada animada es solo del inicio ("/" o "/en"): se saltea si ya la vio
+            en esta visita, si llega a una sección con #, o en otras páginas (como /misty-mugs) */}
         <script
           dangerouslySetInnerHTML={{
             __html:
-              "(function(){var d=document.documentElement;d.classList.add('js');try{if(sessionStorage.getItem('intro')||location.hash){d.classList.add('sin-intro')}sessionStorage.setItem('intro','1')}catch(e){}})()",
+              "(function(){var d=document.documentElement;d.classList.add('js');var i=/^\\/(en\\/?)?$/.test(location.pathname);if(!i){d.classList.add('sin-intro');return}try{if(sessionStorage.getItem('intro')||location.hash){d.classList.add('sin-intro')}sessionStorage.setItem('intro','1')}catch(e){}})()",
           }}
         />
       </head>
