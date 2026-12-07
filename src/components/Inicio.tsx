@@ -12,6 +12,7 @@ import Movimiento from "@/components/Movimiento";
 import Marquesina from "@/components/Marquesina";
 import Galeria from "@/components/Galeria";
 import JsonLd from "@/components/JsonLd";
+import MistyTeaser from "@/components/misty/MistyTeaser";
 import type { Menu as MenuDatos } from "@/lib/menu";
 import { foto } from "@/lib/fotos";
 import { PIEZAS } from "@/data/archivo";
@@ -50,6 +51,8 @@ export default function Inicio({ idioma, menu }: { idioma: Idioma; menu: MenuDat
         <Menu idioma={idioma} categorias={menu.categorias} />
         <Promos idioma={idioma} promos={menu.promos} fotoCafe={fotoCafe} />
         <Archivo idioma={idioma} fotos={fotosArchivo} />
+        {/* La puerta a la ventanilla de tazas (submarca Misty Mugs, página /misty-mugs) */}
+        <MistyTeaser idioma={idioma} />
         <Momentos idioma={idioma} momentos={momentos} />
         <Visitanos idioma={idioma} fotoFachada={foto("fachada")} />
       </main>
