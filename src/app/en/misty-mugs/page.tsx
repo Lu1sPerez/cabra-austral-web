@@ -2,12 +2,11 @@ import MistyPagina from "@/components/misty/MistyPagina";
 import { metadataMisty } from "@/i18n/metadata";
 import { obtenerTazas } from "@/lib/tazas";
 
-// Misty Mugs, la ventanilla de tazas (castellano). La versión en inglés está en src/app/en/misty-mugs/page.tsx.
-// Se arma en cada visita, así las tazas siempre son las que están a la venta en el POS.
+// Misty Mugs in English (/en/misty-mugs). Texts are in src/i18n/textos.ts (misty).
 export const dynamic = "force-dynamic";
-export const metadata = metadataMisty("es");
+export const metadata = metadataMisty("en");
 
 export default async function Page() {
   const { tazas } = await obtenerTazas();
-  return <MistyPagina idioma="es" tazas={tazas} />;
+  return <MistyPagina idioma="en" tazas={tazas} />;
 }
