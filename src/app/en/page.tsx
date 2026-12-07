@@ -1,12 +1,12 @@
-import MistyPagina from "@/components/misty/MistyPagina";
-import { metadataMisty } from "@/i18n/metadata";
-import { obtenerTazas } from "@/lib/tazas";
+import Inicio from "@/components/Inicio";
+import { metadataDe } from "@/i18n/metadata";
+import { obtenerMenu } from "@/lib/menu";
 
-// Misty Mugs in English (/en/misty-mugs). Texts are in src/i18n/textos.ts (misty).
+// Versión en inglés (/en). Los textos están en src/i18n/textos.ts y el menú en src/i18n/menu-en.ts.
 export const dynamic = "force-dynamic";
-export const metadata = metadataMisty("en");
+export const metadata = metadataDe("en");
 
 export default async function Page() {
-  const { tazas } = await obtenerTazas();
-  return <MistyPagina idioma="en" tazas={tazas} />;
+  const menu = await obtenerMenu("en");
+  return <Inicio idioma="en" menu={menu} />;
 }
