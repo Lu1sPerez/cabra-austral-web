@@ -26,6 +26,7 @@ const es = {
     menu: "Menú",
     archivo: "Mates y tazas",
     visitanos: "Visítanos",
+    tazas: "Tazas",
     otroIdioma: { codigo: "EN", nombre: "View this page in English", lang: "en" },
   },
 
@@ -143,6 +144,62 @@ const es = {
   },
 
   whatsapp: "¡Hola Cabra Austral! Quería hacer una consulta.",
+
+  // Misty Mugs: la ventanilla de tazas (página /misty-mugs y su lámina en el inicio)
+  misty: {
+    nombre: "Cabra Austral × Misty Mugs",
+    meta: {
+      titulo: "Cabra Austral × Misty Mugs · Tazas en Perito Moreno",
+      descripcion:
+        "Misty Mugs, la ventanilla de tazas de Cabra Austral: tazas para sorbos lentos, elegidas una por una. Las ves en la barra de 9 de Julio 1453, Perito Moreno.",
+    },
+    teaser: {
+      etiqueta: "nuestra ventanilla de tazas",
+      frase: "Una nube en cada taza",
+      texto: "Misty Mugs es la casa de las tazas de Cabra Austral: tazas para sorbos lentos, elegidas una por una.",
+      entrar: "Entrar a la ventanilla",
+    },
+    portada: {
+      etiqueta: "una ventanilla de cabra austral",
+      frase: "Una nube en cada taza",
+      bajada: "Tazas para sorbos lentos, elegidas una por una. Las ves en la barra de Cabra Austral y te las llevás a casa.",
+      verTazas: "Ver las tazas",
+      whatsapp: "Escribinos",
+    },
+    tazas: {
+      etiqueta: "lo que hay en la ventanilla · se actualiza sola",
+      titulo: ["Las", "tazas"],
+      bajada: "Cuando una taza encuentra casa, desaparece de acá.",
+      consultar: "Consultar",
+      consultarPor: (taza: string) => ` por ${taza} por WhatsApp`,
+      mensaje: (taza: string) => `¡Hola! Vi en la web la taza «${taza}» de Misty Mugs. ¿Sigue disponible?`,
+      foto: (taza: string) => `${taza}, de Misty Mugs`,
+      dibujo: (taza: string) => `${taza}: todavía sin foto`,
+      vacia: "Se fueron todas. Ya llegan nuevas.",
+      vaciaTexto: "Escribinos y te avisamos cuando lleguen.",
+      vaciaMensaje: "¡Hola! ¿Cuándo llegan tazas nuevas de Misty Mugs?",
+    },
+    cuidados: {
+      etiqueta: "cuidados",
+      titulo: ["Cómo cuidar", "tu taza"],
+      bajada: "Tres gestos simples para que te acompañe muchos años.",
+      gestos: [
+        { titulo: "A mano y sin apuro", texto: "Lavala con esponja suave y detergente común. Nada de virulana." },
+        { titulo: "Sin sustos de temperatura", texto: "Evitá los cambios bruscos: nada de pasarla del freezer al agua hirviendo." },
+        { titulo: "Microondas y lavavajillas", texto: "Depende de cada taza. Preguntanos antes de usarlos." },
+      ],
+    },
+    visita: {
+      etiqueta: "dónde encontrarlas",
+      frase: "Sorbos lentos, días suaves.",
+      firma: "— la nube",
+      texto: "Las tazas viven en la barra de Cabra Austral. Pasá a verlas o escribinos y te contamos de cada una.",
+      comoLlegar: "Cómo llegar",
+      whatsapp: "Escribinos por WhatsApp",
+      mensaje: "¡Hola! Quería consultar por las tazas de Misty Mugs.",
+      volver: "Volver a Cabra Austral",
+    },
+  },
 };
 
 export type Textos = typeof es;
@@ -166,6 +223,7 @@ const en: Textos = {
     menu: "Menu",
     archivo: "Mates & mugs",
     visitanos: "Visit us",
+    tazas: "Mugs",
     otroIdioma: { codigo: "ES", nombre: "Ver esta página en castellano", lang: "es" },
   },
 
@@ -282,6 +340,61 @@ const en: Textos = {
   },
 
   whatsapp: "Hi Cabra Austral! I have a question.",
+
+  misty: {
+    nombre: "Cabra Austral × Misty Mugs",
+    meta: {
+      titulo: "Cabra Austral × Misty Mugs · Mugs in Perito Moreno",
+      descripcion:
+        "Misty Mugs, the mug corner at Cabra Austral: mugs for slow sips, picked one by one. Find them at the counter, 9 de Julio 1453, Perito Moreno, Patagonia.",
+    },
+    teaser: {
+      etiqueta: "our little mug shop",
+      frase: "A cloud in every mug",
+      texto: "Misty Mugs is Cabra Austral's home for mugs: mugs for slow sips, picked one by one.",
+      entrar: "Step inside",
+    },
+    portada: {
+      etiqueta: "a little shop inside cabra austral",
+      frase: "A cloud in every mug",
+      bajada: "Mugs for slow sips, picked one by one. See them at the Cabra Austral counter and take one home.",
+      verTazas: "See the mugs",
+      whatsapp: "Message us",
+    },
+    tazas: {
+      etiqueta: "what's on the shelf · updated live",
+      titulo: ["The", "mugs"],
+      bajada: "When a mug finds a home, it disappears from here.",
+      consultar: "Ask about it",
+      consultarPor: (taza: string) => `: ${taza}, on WhatsApp`,
+      mensaje: (taza: string) => `Hi! I saw the "${taza}" mug from Misty Mugs on your website. Is it still available?`,
+      foto: (taza: string) => `${taza}, from Misty Mugs`,
+      dibujo: (taza: string) => `${taza}: no photo yet`,
+      vacia: "All gone. New ones are on their way.",
+      vaciaTexto: "Message us and we'll let you know when they arrive.",
+      vaciaMensaje: "Hi! When are new Misty Mugs arriving?",
+    },
+    cuidados: {
+      etiqueta: "care",
+      titulo: ["How to care", "for your mug"],
+      bajada: "Three simple habits so it stays with you for years.",
+      gestos: [
+        { titulo: "By hand, no rush", texto: "Wash it with a soft sponge and regular dish soap. No steel wool." },
+        { titulo: "No temperature shocks", texto: "Avoid sudden changes: never straight from the freezer into boiling water." },
+        { titulo: "Microwave and dishwasher", texto: "It depends on each mug. Ask us before using them." },
+      ],
+    },
+    visita: {
+      etiqueta: "where to find them",
+      frase: "Slow sips, soft days.",
+      firma: "— the cloud",
+      texto: "The mugs live at the Cabra Austral counter. Come see them, or message us and we'll tell you about each one.",
+      comoLlegar: "Get directions",
+      whatsapp: "Message us on WhatsApp",
+      mensaje: "Hi! I'd like to ask about the Misty Mugs.",
+      volver: "Back to Cabra Austral",
+    },
+  },
 };
 
 export const TEXTOS: Record<Idioma, Textos> = { es, en };
