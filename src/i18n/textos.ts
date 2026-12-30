@@ -27,6 +27,7 @@ const es = {
     archivo: "Mates y tazas",
     visitanos: "Visítanos",
     tazas: "Tazas",
+    mates: "Mates",
     otroIdioma: { codigo: "EN", nombre: "View this page in English", lang: "en" },
   },
 
@@ -125,8 +126,10 @@ const es = {
   },
 
   horarios: {
-    semana: "Lunes a viernes",
+    semana: "Lunes, martes, jueves y viernes",
+    miercoles: "Miércoles",
     finde: "Sábados y domingos",
+    cerrado: "Cerrado",
     abierto: (cierra: string) => `Abierto ahora · cierra a las ${cierra}`,
     abreHoy: (abre: string) => `Cerrado · abre a las ${abre}`,
     abreOtroDia: (dia: string, abre: string) => `Cerrado · abre el ${dia} a las ${abre}`,
@@ -200,6 +203,84 @@ const es = {
       volver: "Volver a Cabra Austral",
     },
   },
+
+  // Sur Mates: la matera de Cabra Austral (página /sur-mates y su lámina en el inicio)
+  sur: {
+    nombre: "Cabra Austral × Sur Mates",
+    meta: {
+      titulo: "Cabra Austral × Sur Mates · Mates y bombillas en Perito Moreno",
+      descripcion:
+        "Sur Mates, la matera de Cabra Austral: mates de calabaza y algarrobo, bombillas y accesorios. Los ves en la barra de 9 de Julio 1453, Perito Moreno, Santa Cruz.",
+    },
+    sello: "Sello de Sur Mates: un mate con bombilla y la frase «Mateando en el Sur»",
+    teaser: {
+      etiqueta: "nuestra matera",
+      frase: ["Mateando", "en el Sur"],
+      texto: "Sur Mates es la matera de Cabra Austral: mates, bombillas y accesorios para la ronda de todos los días.",
+      entrar: "Entrar a Sur Mates",
+    },
+    portada: {
+      etiqueta: "una matera de cabra austral",
+      titulo: ["Mateando", "en el Sur"],
+      rubro: "Mates, bombillas y accesorios",
+      bajada: "Calabaza, algarrobo, cuero y alpaca. Los ves en la barra de Cabra Austral y te los llevás a casa.",
+      verMates: "Ver los mates",
+      whatsapp: "Escribinos",
+    },
+    mates: {
+      etiqueta: "lo que hay en la matera · se actualiza sola",
+      titulo: ["Los", "mates"],
+      bajada: "Cuando un mate encuentra casa, desaparece de acá.",
+      grupos: { mates: "Mates y accesorios", bombillas: "Bombillas" },
+      consultar: "Consultar",
+      consultarPor: (pieza: string) => ` por ${pieza} por WhatsApp`,
+      mensaje: (pieza: string) => `¡Hola! Vi en la web «${pieza}» de Sur Mates. ¿Sigue disponible?`,
+      foto: (pieza: string) => `${pieza}, de Sur Mates`,
+      dibujo: (pieza: string) => `${pieza}: todavía sin foto`,
+      vacia: "Se fueron todos. Ya llegan nuevos.",
+      vaciaTexto: "Escribinos y te avisamos cuando lleguen.",
+      vaciaMensaje: "¡Hola! ¿Cuándo llegan mates nuevos de Sur Mates?",
+    },
+    cuidados: {
+      etiqueta: "cuidados",
+      titulo: ["Cómo curar", "tu mate"],
+      bajada: "Antes de la primera cebada, curalo. Los pasos dependen de qué está hecho.",
+      curados: [
+        {
+          material: "Calabaza",
+          pasos: [
+            "Cargá yerba hasta ¾ del mate y sumá un poco de agua a temperatura de mate. Dejalo reposar 24\u00a0horas.",
+            "Retirá la yerba y raspá el interior para sacar el hollejo de la calabaza.",
+            "Repetí los pasos 1 y 2 durante 3\u00a0días.",
+            "Enjuagalo hasta que no queden restos.",
+          ],
+        },
+        {
+          material: "Algarrobo",
+          pasos: [
+            "Untá bien todo el interior con manteca y dejalo reposar 6\u00a0horas.",
+            "Cargá yerba hasta ¾ del mate y sumá agua a temperatura de mate. Dejalo reposar 12\u00a0horas.",
+            "Retirá la yerba raspando bien las paredes y enjuagalo hasta quitar toda la grasa.",
+            "Secá bien el interior.",
+          ],
+        },
+      ],
+      diario: {
+        titulo: "Todos los días",
+        gestos: ["No mojes el cuero.", "No lo llenes hasta el tope.", "Limpiá la virola con franela y Brilla Metal."],
+      },
+    },
+    visita: {
+      etiqueta: "dónde encontrarlos",
+      titulo: ["Nos encontrás", "en Cabra Austral"],
+      texto: "Los mates viven en la barra de Cabra Austral. Pasá a verlos o escribinos y te contamos de cada uno.",
+      comoLlegar: "Cómo llegar",
+      whatsapp: "Escribinos por WhatsApp",
+      mensaje: "¡Hola! Quería consultar por los mates de Sur Mates.",
+      instagram: "Sur Mates en Instagram",
+      volver: "Volver a Cabra Austral",
+    },
+  },
 };
 
 export type Textos = typeof es;
@@ -224,6 +305,7 @@ const en: Textos = {
     archivo: "Mates & mugs",
     visitanos: "Visit us",
     tazas: "Mugs",
+    mates: "Mates",
     otroIdioma: { codigo: "ES", nombre: "Ver esta página en castellano", lang: "es" },
   },
 
@@ -321,8 +403,10 @@ const en: Textos = {
   },
 
   horarios: {
-    semana: "Monday to Friday",
+    semana: "Monday, Tuesday, Thursday and Friday",
+    miercoles: "Wednesday",
     finde: "Saturday and Sunday",
+    cerrado: "Closed",
     abierto: (cierra: string) => `Open now · closes at ${cierra}`,
     abreHoy: (abre: string) => `Closed · opens at ${abre}`,
     abreOtroDia: (dia: string, abre: string) => `Closed · opens ${dia} at ${abre}`,
@@ -392,6 +476,83 @@ const en: Textos = {
       comoLlegar: "Get directions",
       whatsapp: "Message us on WhatsApp",
       mensaje: "Hi! I'd like to ask about the Misty Mugs.",
+      volver: "Back to Cabra Austral",
+    },
+  },
+
+  sur: {
+    nombre: "Cabra Austral × Sur Mates",
+    meta: {
+      titulo: "Cabra Austral × Sur Mates · Mate gourds and bombillas in Perito Moreno",
+      descripcion:
+        "Sur Mates, the mate corner at Cabra Austral: gourd and carob wood mates, bombillas and accessories. Find them at the counter, 9 de Julio 1453, Perito Moreno, Patagonia.",
+    },
+    sello: "Sur Mates stamp: a mate with its bombilla and the words “Mateando en el Sur”",
+    teaser: {
+      etiqueta: "our mate corner",
+      frase: ["Mateando", "en el Sur"],
+      texto: "Sur Mates is Cabra Austral's mate corner: mates, bombillas and accessories for the everyday round.",
+      entrar: "Visit Sur Mates",
+    },
+    portada: {
+      etiqueta: "a mate corner by cabra austral",
+      titulo: ["Mateando", "en el Sur"],
+      rubro: "Mates, bombillas and accessories",
+      bajada: "Gourd, carob wood, leather and alpaca silver. See them at the Cabra Austral counter and take one home.",
+      verMates: "See the mates",
+      whatsapp: "Message us",
+    },
+    mates: {
+      etiqueta: "what's in the corner · updates itself",
+      titulo: ["The", "mates"],
+      bajada: "When a mate finds a home, it disappears from here.",
+      grupos: { mates: "Mates and accessories", bombillas: "Bombillas" },
+      consultar: "Ask about it",
+      consultarPor: (pieza: string) => `: ${pieza}, on WhatsApp`,
+      mensaje: (pieza: string) => `Hi! I saw "${pieza}" from Sur Mates on your website. Is it still available?`,
+      foto: (pieza: string) => `${pieza}, from Sur Mates`,
+      dibujo: (pieza: string) => `${pieza}: no photo yet`,
+      vacia: "All gone. New ones are on the way.",
+      vaciaTexto: "Message us and we'll let you know when they arrive.",
+      vaciaMensaje: "Hi! When are new Sur Mates arriving?",
+    },
+    cuidados: {
+      etiqueta: "care",
+      titulo: ["How to cure", "your mate"],
+      bajada: "Cure it before the first round. The steps depend on what it's made of.",
+      curados: [
+        {
+          material: "Gourd",
+          pasos: [
+            "Fill the mate ¾ with yerba and add a little water at mate temperature (hot, not boiling). Let it rest for 24\u00a0hours.",
+            "Remove the yerba and scrape the inside to take out the loose gourd skin.",
+            "Repeat steps 1 and 2 for 3\u00a0days.",
+            "Rinse it until nothing is left.",
+          ],
+        },
+        {
+          material: "Carob wood",
+          pasos: [
+            "Spread butter all over the inside and let it rest for 6\u00a0hours.",
+            "Fill it ¾ with yerba and add water at mate temperature. Let it rest for 12\u00a0hours.",
+            "Remove the yerba, scraping the walls well, and rinse until all the fat is gone.",
+            "Dry the inside well.",
+          ],
+        },
+      ],
+      diario: {
+        titulo: "Every day",
+        gestos: ["Don't get the leather wet.", "Don't fill it to the brim.", "Clean the metal rim with a soft cloth and metal polish."],
+      },
+    },
+    visita: {
+      etiqueta: "where to find them",
+      titulo: ["Find us", "at Cabra Austral"],
+      texto: "The mates live at the Cabra Austral counter. Come see them, or message us and we'll tell you about each one.",
+      comoLlegar: "Get directions",
+      whatsapp: "Message us on WhatsApp",
+      mensaje: "Hi! I'd like to ask about the Sur Mates mates.",
+      instagram: "Sur Mates on Instagram",
       volver: "Back to Cabra Austral",
     },
   },
