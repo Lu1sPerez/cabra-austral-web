@@ -954,3 +954,162 @@ html {
     transition: none;
   }
 }
+
+/* ---------- Sur Mates: la matera (submarca de mates) ----------
+   Por dentro, la identidad de Sur Mates: azul noche, crema y celeste, la letra del sello (Alfa Slab One),
+   Oswald en mayúscula para nombres y subtítulos, Bitter para los textos y la guarda de hojas de la virola.
+   El marco (barra, láminas, botones píldora, pie) es el de Cabra Austral. */
+.sur {
+  font-family: var(--font-bitter), Georgia, serif;
+}
+.sur :focus-visible {
+  outline-color: #12233f;
+}
+.sur .bg-sur-noche :focus-visible {
+  outline-color: #f5ecd8;
+}
+.sur-titulo {
+  font-family: var(--font-sello), Rockwell, Georgia, serif;
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: -0.005em;
+  font-size: clamp(2.8rem, 11vw, 6.2rem);
+}
+.sur-titulo-medio {
+  font-size: clamp(2.6rem, 7.5vw, 4.6rem);
+}
+.sur-titulo-chico {
+  font-size: clamp(1.7rem, 4.5vw, 2.6rem);
+  line-height: 1.08;
+}
+/* "Mateando en el Sur" en la portada: el título más grande de la matera */
+.sur-portada {
+  font-family: var(--font-sello), Rockwell, Georgia, serif;
+  font-weight: 400;
+  line-height: 0.98;
+  font-size: clamp(3.3rem, 13.5vw, 8.4rem);
+}
+.sur-frase {
+  font-family: var(--font-sello), Rockwell, Georgia, serif;
+  font-weight: 400;
+  line-height: 1.02;
+  font-size: clamp(2.3rem, 7.5vw, 4.4rem);
+}
+.sur-rubro {
+  font-family: var(--font-angosta), "Arial Narrow", sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  line-height: 1.2;
+  font-size: clamp(1.2rem, 2.6vw, 1.7rem);
+}
+.sur-bajada {
+  font-size: clamp(1.08rem, 1.7vw, 1.28rem);
+  line-height: 1.55;
+}
+/* Nombre de cada bloque de la grilla ("Mates y accesorios") y de "Todos los días" */
+.sur-grupo {
+  font-family: var(--font-angosta), "Arial Narrow", sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-size: clamp(1.15rem, 2vw, 1.45rem);
+  line-height: 1.2;
+}
+/* Nombre de cada pieza, como en las etiquetas de la identidad */
+.sur-nombre {
+  font-family: var(--font-angosta), "Arial Narrow", sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  line-height: 1.18;
+  font-size: clamp(0.98rem, 1.5vw, 1.18rem);
+}
+/* "Calabaza", "Algarrobo" */
+.sur-material {
+  font-family: var(--font-sello), Rockwell, Georgia, serif;
+  font-weight: 400;
+  line-height: 1;
+  font-size: clamp(2rem, 4.4vw, 2.9rem);
+  color: #8db8da;
+}
+/* Recuadro de cada pieza: color plano, puntas apenas redondeadas, proporción 4:5 como las fotos */
+.sur-tarjeta {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  border-radius: 6px;
+}
+.sur-tarjeta img {
+  transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+@media (hover: hover) {
+  .sur-tarjeta:hover img {
+    transform: scale(1.04);
+  }
+}
+/* Número de cada paso del curado: círculo crema con el número en azul, como en las tarjetas de cuidados */
+.sur-numero {
+  display: inline-flex;
+  flex: none;
+  height: 2.6rem;
+  width: 2.6rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: #f5ecd8;
+  color: #12233f;
+  font-family: var(--font-sello), Rockwell, Georgia, serif;
+  font-size: 1.2rem;
+  line-height: 1;
+}
+/* El rombo dorado de la guarda, como viñeta */
+.sur-rombo {
+  flex: none;
+  width: 0.7rem;
+  height: 0.7rem;
+  margin-top: 0.45em;
+  background: #d7a53c;
+  transform: rotate(45deg) scaleY(1.18);
+}
+/* Guarda de hojas: un módulo de 300 × 100 que se repite de lado a lado, centrado */
+.sur-guarda {
+  height: clamp(40px, 5.5vw, 64px);
+  background-repeat: repeat-x;
+  background-size: auto 100%;
+  background-position: center;
+}
+.sur-guarda-noche {
+  background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 100'><path d='M0 12L10 0L20 12ZM20 12L30 0L40 12ZM40 12L50 0L60 12ZM60 12L70 0L80 12ZM80 12L90 0L100 12ZM100 12L110 0L120 12ZM120 12L130 0L140 12ZM140 12L150 0L160 12ZM160 12L170 0L180 12ZM180 12L190 0L200 12ZM200 12L210 0L220 12ZM220 12L230 0L240 12ZM240 12L250 0L260 12ZM260 12L270 0L280 12ZM280 12L290 0L300 12ZM0 88L10 100L20 88ZM20 88L30 100L40 88ZM40 88L50 100L60 88ZM60 88L70 100L80 88ZM80 88L90 100L100 88ZM100 88L110 100L120 88ZM120 88L130 100L140 88ZM140 88L150 100L160 88ZM160 88L170 100L180 88ZM180 88L190 100L200 88ZM200 88L210 100L220 88ZM220 88L230 100L240 88ZM240 88L250 100L260 88ZM260 88L270 100L280 88ZM280 88L290 100L300 88Z' fill='%238DB8DA'/><path d='M0 18H300M0 82H300' stroke='%238DB8DA' stroke-width='3'/><path d='M20 50H112M280 50H188' stroke='%23F5ECD8' stroke-width='3' stroke-linecap='round'/><path d='M30 48.8C39.01 51.27 51 41.44 54.43 29.71C42.22 30.21 29.78 39.45 30 48.8ZM60 48.8C69.01 51.27 81 41.44 84.43 29.71C72.22 30.21 59.78 39.45 60 48.8ZM88 48.8C96.31 51.83 106.32 43.53 108.49 32.79C97.55 32.3 87.07 40.01 88 48.8ZM30 51.2C29.78 60.55 42.22 69.79 54.43 70.29C51 58.56 39.01 48.73 30 51.2ZM60 51.2C59.78 60.55 72.22 69.79 84.43 70.29C81 58.56 69.01 48.73 60 51.2ZM88 51.2C87.07 59.99 97.55 67.7 108.49 67.21C106.32 56.47 96.31 48.17 88 51.2ZM110 50C115.04 56.5 129.04 56.17 138 50C129.04 43.83 115.04 43.5 110 50ZM270 48.8C270.22 39.45 257.78 30.21 245.57 29.71C249 41.44 260.99 51.27 270 48.8ZM240 48.8C240.22 39.45 227.78 30.21 215.57 29.71C219 41.44 230.99 51.27 240 48.8ZM212 48.8C212.93 40.01 202.45 32.3 191.51 32.79C193.68 43.53 203.69 51.83 212 48.8ZM270 51.2C260.99 48.73 249 58.56 245.57 70.29C257.78 69.79 270.22 60.55 270 51.2ZM240 51.2C230.99 48.73 219 58.56 215.57 70.29C227.78 69.79 240.22 60.55 240 51.2ZM212 51.2C203.69 48.17 193.68 56.47 191.51 67.21C202.45 67.7 212.93 59.99 212 51.2ZM190 50C184.96 43.5 170.96 43.83 162 50C170.96 56.17 184.96 56.5 190 50Z' fill='%23F5ECD8'/><path d='M-11 50L0 37L11 50L0 63ZM289 50L300 37L311 50L300 63Z' fill='%23D7A53C'/><circle cx='150' cy='50' r='4.6' fill='%23D7A53C'/></svg>");
+}
+.sur-guarda-crema {
+  background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 100'><path d='M0 12L10 0L20 12ZM20 12L30 0L40 12ZM40 12L50 0L60 12ZM60 12L70 0L80 12ZM80 12L90 0L100 12ZM100 12L110 0L120 12ZM120 12L130 0L140 12ZM140 12L150 0L160 12ZM160 12L170 0L180 12ZM180 12L190 0L200 12ZM200 12L210 0L220 12ZM220 12L230 0L240 12ZM240 12L250 0L260 12ZM260 12L270 0L280 12ZM280 12L290 0L300 12ZM0 88L10 100L20 88ZM20 88L30 100L40 88ZM40 88L50 100L60 88ZM60 88L70 100L80 88ZM80 88L90 100L100 88ZM100 88L110 100L120 88ZM120 88L130 100L140 88ZM140 88L150 100L160 88ZM160 88L170 100L180 88ZM180 88L190 100L200 88ZM200 88L210 100L220 88ZM220 88L230 100L240 88ZM240 88L250 100L260 88ZM260 88L270 100L280 88ZM280 88L290 100L300 88Z' fill='%233F6CA6'/><path d='M0 18H300M0 82H300' stroke='%233F6CA6' stroke-width='3'/><path d='M20 50H112M280 50H188' stroke='%2312233F' stroke-width='3' stroke-linecap='round'/><path d='M30 48.8C39.01 51.27 51 41.44 54.43 29.71C42.22 30.21 29.78 39.45 30 48.8ZM60 48.8C69.01 51.27 81 41.44 84.43 29.71C72.22 30.21 59.78 39.45 60 48.8ZM88 48.8C96.31 51.83 106.32 43.53 108.49 32.79C97.55 32.3 87.07 40.01 88 48.8ZM30 51.2C29.78 60.55 42.22 69.79 54.43 70.29C51 58.56 39.01 48.73 30 51.2ZM60 51.2C59.78 60.55 72.22 69.79 84.43 70.29C81 58.56 69.01 48.73 60 51.2ZM88 51.2C87.07 59.99 97.55 67.7 108.49 67.21C106.32 56.47 96.31 48.17 88 51.2ZM110 50C115.04 56.5 129.04 56.17 138 50C129.04 43.83 115.04 43.5 110 50ZM270 48.8C270.22 39.45 257.78 30.21 245.57 29.71C249 41.44 260.99 51.27 270 48.8ZM240 48.8C240.22 39.45 227.78 30.21 215.57 29.71C219 41.44 230.99 51.27 240 48.8ZM212 48.8C212.93 40.01 202.45 32.3 191.51 32.79C193.68 43.53 203.69 51.83 212 48.8ZM270 51.2C260.99 48.73 249 58.56 245.57 70.29C257.78 69.79 270.22 60.55 270 51.2ZM240 51.2C230.99 48.73 219 58.56 215.57 70.29C227.78 69.79 240.22 60.55 240 51.2ZM212 51.2C203.69 48.17 193.68 56.47 191.51 67.21C202.45 67.7 212.93 59.99 212 51.2ZM190 50C184.96 43.5 170.96 43.83 162 50C170.96 56.17 184.96 56.5 190 50Z' fill='%2312233F'/><path d='M-11 50L0 37L11 50L0 63ZM289 50L300 37L311 50L300 63Z' fill='%23D7A53C'/><circle cx='150' cy='50' r='4.6' fill='%23D7A53C'/></svg>");
+}
+/* La lámina de Sur Mates del inicio termina en la franja azul: el espacio que tapa la lámina siguiente también es azul */
+.sur-solape-noche::after {
+  background: #12233f;
+}
+/* El sello entra como si lo estamparan: llega un poco girado y más grande, y se asienta */
+.sur-estampa {
+  animation: sur-estampa 0.85s cubic-bezier(0.2, 0.9, 0.3, 1.15) both;
+  animation-delay: calc(var(--t) + 0.35s);
+}
+@keyframes sur-estampa {
+  from {
+    opacity: 0;
+    transform: scale(1.14) rotate(-9deg);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sur-estampa {
+    animation: none;
+  }
+  .sur-tarjeta img {
+    transition: none;
+  }
+}
