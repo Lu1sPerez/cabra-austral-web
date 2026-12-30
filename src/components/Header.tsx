@@ -2,12 +2,18 @@ import { Cabra, TextoMarca } from "./Logo";
 import { COOKIE_IDIOMA, RUTA, type Idioma } from "@/i18n/idiomas";
 import { TEXTOS } from "@/i18n/textos";
 import { RUTA_MISTY } from "@/lib/misty";
+import { RUTA_SUR } from "@/lib/sur";
+
+type Pagina = "inicio" | "misty" | "sur";
 
 type Props = {
   idioma: Idioma;
-  /** En qué página está la barra: el inicio o la ventanilla de Misty Mugs (/misty-mugs) */
-  pagina?: "inicio" | "misty";
+  /** En qué página está la barra: el inicio, la ventanilla de Misty Mugs (/misty-mugs) o la matera de Sur Mates (/sur-mates) */
+  pagina?: Pagina;
 };
+
+/** Dirección de cada página en los dos idiomas (para el botón ES / EN) */
+const RUTAS: Record<Pagina, Record<Idioma, string>> = { inicio: RUTA, misty: RUTA_MISTY, sur: RUTA_SUR };
 
 export default function Header({ idioma, pagina = "inicio" }: Props) {
   const t = TEXTOS[idioma].header;
@@ -18,15 +24,16 @@ export default function Header({ idioma, pagina = "inicio" }: Props) {
   const links = enInicio
     ? [
         { href: "#menu", texto: t.menu },
-        { href: "#archivo", texto: t.archivo },
+        // "Mates y tazas" lleva a la lámina de Sur Mates, que tiene justo debajo la de Misty Mugs
+        { href: "#sur-mates", texto: t.archivo },
         { href: "#visitanos", texto: t.visitanos },
       ]
     : [
         { href: `${inicio}#menu`, texto: t.menu },
-        { href: "#tazas", texto: t.tazas },
+        pagina === "sur" ? { href: "#mates", texto: t.mates } : { href: "#tazas", texto: t.tazas },
         { href: `${inicio}#visitanos`, texto: t.visitanos },
       ];
-  const rutaOtroIdioma = enInicio ? RUTA[otro] : RUTA_MISTY[otro];
+  const rutaOtroIdioma = RUTAS[pagina][otro];
 
   return (
     // Barra flotante: una píldora de vidrio que deja ver la página por detrás
